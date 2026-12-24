@@ -1,3 +1,4 @@
+import 'package:access_control/app/theme/app_theme.dart';
 import 'package:access_control/features/home/presentation/routes/home.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -9,7 +10,10 @@ class AccessControlApp extends StatelessWidget {
     return MaterialApp(
       title: 'Access Control',
       debugShowCheckedModeBanner: false,
-      home: const HomePage(),
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
+      themeMode: ThemeMode.light,
+      home: const HomeScreen(),
     );
   }
 }
